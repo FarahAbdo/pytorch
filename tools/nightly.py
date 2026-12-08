@@ -98,6 +98,7 @@ PACKAGES_TO_INSTALL = (
     "ruff",
     "mypy",
     "pytest",
+    "expecttest",
     "hypothesis",
     "ipython",
     "rich",
